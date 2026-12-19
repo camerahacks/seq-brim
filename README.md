@@ -20,7 +20,9 @@ Would like to support my work? Buy me a coffee.
 | File | What it is |
 |---|---|
 | `src/index.html` | The app: layout, file picker, preview canvas, download |
-| `src/style.css` | The app's styles |
+| `src/styles/brand.css` | dphacks brand shared across apps: colors, type, buttons, header |
+| `src/styles/style.css` | This app's layout |
+| `src/img/dphacks-logo.png` | dphacks logo, used in the header and as the tab icon |
 | `src/seqbrim-core.js` | The G-code logic (parse, assign brim loops, rewrite) |
 | `src/example.gcode` | Example file: three shapes, each with a brim, plus a skirt |
 | `src/example.js` | The same example wrapped as a script, which the page loads on open. Generated: run `python3 tools/make_example.py` after changing `example.gcode` |

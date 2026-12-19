@@ -4,13 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sequential brim fixer</title>
-<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/dphacks-logo.png">
+<link rel="stylesheet" href="styles/brand.css">
+<link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
 
 <header class="band"><div class="wrap">
   <h1>Sequential brim fixer</h1>
   <p>PrusaSlicer prints every object's brim at the start of a sequential print. Drop in the G-code to print each brim right before each object.</p>
+  <p class="by">
+    <a href="https://dphacks.com" target="_blank" rel="noopener"><img src="img/dphacks-logo.png" alt="" width="28" height="28"><span>Powered by <b>dphacks.com</b></span></a>
+    <span aria-hidden="true">·</span>
+    <a href="https://www.youtube.com/@makerbymistake" target="_blank" rel="noopener"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#ff003d"/><path d="M11 5.5 19.5 10 11 14.5z" fill="#fff"/></svg><span>Maker by Mistake on YouTube</span></a>
+  </p>
 </div></header>
 
 <main class="band"><div class="wrap tool">
@@ -80,7 +87,7 @@
     <li>Time and progress estimates (M73) in the file aren't updated, so the printer's countdown may be off by the brim's print time.</li>
   </ul>
 </div></section>
-<footer class="band"><div class="wrap">seqbrim 1.0 · self-hosted · runs entirely in your browser</div></footer>
+<footer class="band"><div class="wrap">seqbrim 1.0 · runs entirely in your browser</div></footer>
 
 <script type="text/plain" id="pyData">#!/usr/bin/env python3
 #
@@ -762,7 +769,8 @@ if __name__ == "__main__":
 <script>
 {
 const $ = id => document.getElementById(id);
-const COLORS = ["#1240e0", "#e0457b", "#0f9d7a", "#e8890c", "#7a4cff", "#0a8fc2", "#b8326e", "#5c8a00"];
+// Object colours avoid reds and pinks so they never read as the dphacks brand red.
+const COLORS = ["#2f5bd3", "#0f9d7a", "#e8890c", "#7a4cff", "#0a8fc2", "#5c8a00", "#475569", "#a16207"];
 let cur = null; // {name, text, res}
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 

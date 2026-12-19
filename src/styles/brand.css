@@ -1,0 +1,49 @@
+/* dphacks brand. Shared by every dphacks web app: copy this file (and img/dphacks-logo.png) as-is,
+   and keep app-specific layout in the app's own stylesheet.
+   One colour only: the logo red. Everything else is neutral. */
+:root{
+  color-scheme:light dark;
+  --brand:#ff003d;                             /* logo red: stripes, logo, small accents. Never behind body text. */
+  --btn:#d10032;                               /* filled buttons: white text passes AA (5.6:1) */
+  --brand-ink:light-dark(#d10032,#ff5c7a);     /* red as text: links, ghost buttons, accent borders */
+  --bg:light-dark(#ffffff,#121216);
+  --ink:light-dark(#16161a,#ededf0);
+  --mute:light-dark(#5a5a64,#a0a0ac);
+  --pale:light-dark(#f6f5f3,#1a1a1f);
+  --line:light-dark(#e2e0dc,#2c2c33);
+  --head:light-dark(#16161a,#0b0b0e);
+  --warn:light-dark(#b42318,#ff8a7a);
+  --focus:light-dark(#16161a,#ededf0);
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.05;margin:0}
+a{color:var(--brand-ink)}
+code{font:14px/1.4 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+pre{overflow-x:auto}
+:focus-visible,label:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+
+button,.btn{font:600 16px/1 Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--btn);background:var(--btn);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--brand-ink);border-color:var(--brand-ink)}
+button:disabled{opacity:.45;cursor:default}
+
+/* Header: charcoal with a logo-red stripe */
+header{background:var(--head);color:#fff;border-bottom:4px solid var(--brand);--focus:#fff}
+header h1{font-size:clamp(30px,4.6vw,48px)}
+header p{margin:10px 0 0;max-width:62ch;color:#d4d4da;font-size:17px}
+
+/* "Powered by dphacks.com" line under the header text */
+header .by{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:18px;font-size:14px;color:#a8a8b2}
+.by a{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#fff;text-decoration:none}
+.by a:hover span{text-decoration:underline;text-underline-offset:3px}
+.by img{width:28px;height:28px;border-radius:50%;flex:none}
+.by svg{width:28px;height:20px;flex:none}
+
+footer{font-size:13px;color:var(--mute)}
