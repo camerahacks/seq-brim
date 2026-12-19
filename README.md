@@ -1,6 +1,9 @@
-# Sequential brim fixer (self-hosted)
+# Sequential brim fixer for PrusaSlicer
 
-Moves each object's brim in a sequential PrusaSlicer print so it prints
+PrusaSlicer prints every object's brim at the start of a sequential print. All brims
+at once.
+
+Sequential brim fixer moves each object's brim in a sequential PrusaSlicer print so it prints
 right before that object instead of all at the start.
 
 Everything runs in the browser. There is no server-side code and no network
@@ -23,7 +26,7 @@ access: the G-code never leaves your machine.
 
 Pick one:
 
-1. **Just open it.** Double-click `src/index.html`. Works offline in any modern browser.
+1. **Just open it.** Download the ```zip``` file from this repo, extract the contents and double-click `src/index.html`. Works offline in any modern browser.
 2. **Any static web server**, e.g. from the `src` folder:
    `python3 -m http.server 8080` then open http://localhost:8080
 3. **Docker:**
