@@ -31,7 +31,7 @@ jobs:
           mkdir -p _site/styles _site/img
           cp src/index.html src/seqbrim-core.js src/example.js seqbrim.py README.md _site/
           cp src/styles/brand.css src/styles/style.css _site/styles/
-          cp src/img/dphacks-logo.png src/img/favicon-32.png src/img/apple-touch-icon.png _site/img/
+          cp src/img/dphacks-logo.png src/img/favicon-32.png src/img/apple-touch-icon.png src/img/kofi6.png _site/img/
           cp LICENSE _site/LICENSE.txt
           touch _site/.nojekyll
 

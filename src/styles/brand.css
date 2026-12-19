@@ -40,6 +40,16 @@ header{background:var(--head);color:#fff;border-bottom:4px solid var(--brand);--
 header h1{font-size:clamp(30px,4.6vw,48px)}
 header p{margin:10px 0 0;max-width:62ch;color:#d4d4da;font-size:17px}
 
+/* Title row with project links (GitHub, Ko-fi) at the top right; wraps under the title on narrow screens */
+header .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 20px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid #ffffff40;border-radius:999px;color:#fff;font-size:14px;font-weight:600;text-decoration:none}
+.links a:hover{border-color:#fff;background:#ffffff14}
+.links svg{width:20px;height:20px;flex:none}
+.links a.kofi{padding:0;border:0;border-radius:12px;background:none}
+.links .kofi img{display:block;height:44px;width:auto}
+.links a.kofi:hover img{filter:brightness(1.08)}
+
 /* "Powered by dphacks.com" line under the header text */
 header .by{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:18px;font-size:14px;color:#a8a8b2}
 .by a{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#fff;text-decoration:none}
