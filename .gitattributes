@@ -1,0 +1,2 @@
+# Keep LF line endings everywhere (example.gcode and the embedded seqbrim.py must stay byte-exact)
+* text=auto eol=lf

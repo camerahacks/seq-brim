@@ -1,0 +1,36 @@
+# G-code test files and outputs (can be large)
+*.gcode
+*.bgcode
+*.gco
+# ...except the example the page loads
+!src/example.gcode
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node (no dependencies, but in case tooling is run here)
+node_modules/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Environment / secrets
+.env
+.env.*
+
+# Claude Code project instructions (kept local)
+CLAUDE.md

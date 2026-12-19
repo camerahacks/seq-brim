@@ -1,0 +1,58 @@
+# Sequential brim fixer (self-hosted)
+
+Moves each object's brim in a sequential PrusaSlicer print so it prints
+right before that object instead of all at the start.
+
+Everything runs in the browser. There is no server-side code and no network
+access: the G-code never leaves your machine.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `src/index.html` | The app: layout, file picker, preview canvas, download |
+| `src/style.css` | The app's styles |
+| `src/seqbrim-core.js` | The G-code logic (parse, assign brim loops, rewrite) |
+| `src/example.gcode` | Example file: three shapes, each with a brim, plus a skirt |
+| `src/example.js` | The same example wrapped as a script, which the page loads on open. Generated: run `python3 tools/make_example.py` after changing `example.gcode` |
+| `tools/make_example.py` | Rebuilds `src/example.js` from `src/example.gcode` |
+| `seqbrim.py` | Same logic in Python, for the command line or PrusaSlicer post-processing |
+| `Dockerfile` | Optional: serves the app with nginx |
+
+## Run it
+
+Pick one:
+
+1. **Just open it.** Double-click `src/index.html`. Works offline in any modern browser.
+2. **Any static web server**, e.g. from the `src` folder:
+   `python3 -m http.server 8080` then open http://localhost:8080
+3. **Docker:**
+   ```
+   docker build -t seqbrim .
+   docker run -d --name seqbrim -p 8080:80 --restart unless-stopped seqbrim
+   ```
+   then open http://your-server:8080
+4. **Existing web server** (nginx, Caddy, Apache, NAS, Home Assistant `www`,
+   GitHub Pages): copy the files in `src/` into any folder it serves.
+
+## Python script
+
+```
+python3 seqbrim.py input.gcode -o output.gcode
+python3 seqbrim.py input.gcode --dry-run      # report only
+```
+
+As a PrusaSlicer post-processing script (Print Settings > Output options):
+
+```
+"C:\Python312\python.exe" "C:\Tools\seqbrim.py";
+/usr/bin/python3 /home/me/seqbrim.py;
+```
+
+Needs plain-text G-code: turn off Printer Settings > General > Binary G-code,
+or convert with File > Convert.
+
+## Keeping the two versions in step
+
+`src/seqbrim-core.js` is a line-by-line port of `seqbrim.py`. If you change one,
+change the other and check that both produce identical output for the same file.
