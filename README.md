@@ -12,6 +12,7 @@ access: the G-code never leaves your machine.
 ![The app with the example file loaded: three objects seen from above, each brim colored by the object it now prints with, and a summary of the loops moved to each object](docs/images/opening_screenshot.png)
 
 Would like to support my work? Buy me a coffee.
+
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J3J6BINRX)
 
 ## Files
@@ -62,5 +63,5 @@ or convert with File > Convert.
 
 ## Keeping the two versions in step
 
-`src/seqbrim-core.js` is a line-by-line port of `seqbrim.py`. If you change one,
-change the other and check that both produce identical output for the same file.
+`src/seqbrim-core.js` is a line-by-line port of `seqbrim.py`. The goal is to keep both
+the ```JS``` and ```PY``` codebase in sync.
