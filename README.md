@@ -9,6 +9,8 @@ right before that object instead of all at the start.
 Everything runs in the browser. There is no server-side code and no network
 access: the G-code never leaves your machine.
 
+[https://camerahacks.github.io/seq-brim/](https://camerahacks.github.io/seq-brim/)
+
 ![The app with the example file loaded: three objects seen from above, each brim colored by the object it now prints with, and a summary of the loops moved to each object](docs/images/opening_screenshot.png)
 
 Would like to support my work? Buy me a coffee.
@@ -32,6 +34,8 @@ Would like to support my work? Buy me a coffee.
 | `Dockerfile` | Optional: serves the app with nginx |
 
 ## Run it
+
+App is live on [https://camerahacks.github.io/seq-brim/](https://camerahacks.github.io/seq-brim/) but pick one of the options below if you prefer to run it yourself.
 
 Pick one:
 
