@@ -1,11 +1,11 @@
-/* dphacks brand. Shared by every dphacks web app: copy this file (and img/dphacks-logo.png) as-is,
+/* dphacks brand. Shared by every dphacks web app: copy this file (and the img/ folder: logo and favicons) as-is,
    and keep app-specific layout in the app's own stylesheet.
    One colour only: the logo red. Everything else is neutral. */
 :root{
   color-scheme:light dark;
-  --brand:#ff003d;                             /* logo red: stripes, logo, small accents. Never behind body text. */
-  --btn:#d10032;                               /* filled buttons: white text passes AA (5.6:1) */
-  --brand-ink:light-dark(#d10032,#ff5c7a);     /* red as text: links, ghost buttons, accent borders */
+  --brand:#ff3333;                             /* logo red: stripes, logo, small accents. Never behind body text. */
+  --btn:#d62828;                               /* filled buttons: white text passes AA (5.0:1) */
+  --brand-ink:light-dark(#d62828,#ff6b6b);     /* red as text: links, ghost buttons, accent borders */
   --bg:light-dark(#ffffff,#121216);
   --ink:light-dark(#16161a,#ededf0);
   --mute:light-dark(#5a5a64,#a0a0ac);
