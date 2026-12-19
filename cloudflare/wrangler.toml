@@ -1,0 +1,10 @@
+# Optional: deploy the Worker from the command line with `npx wrangler deploy`
+# (run inside this folder). The Cloudflare dashboard works just as well.
+name = "seq-brim-proxy"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+routes = [
+  { pattern = "dphacks.com/seq-brim*", zone_name = "dphacks.com" }
+]
