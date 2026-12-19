@@ -11,6 +11,9 @@ access: the G-code never leaves your machine.
 
 ![The app with the example file loaded: three objects seen from above, each brim colored by the object it now prints with, and a summary of the loops moved to each object](docs/images/opening_screenshot.png)
 
+Would like to support my work? Buy me a coffee.
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J3J6BINRX)
+
 ## Files
 
 | File | What it is |
