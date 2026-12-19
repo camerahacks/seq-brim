@@ -37,7 +37,6 @@
 .py ol{margin:0;padding-left:1.2em}
 .py li{margin-bottom:8px}
 .py pre{background:var(--pale);border-radius:8px;padding:12px;margin:8px 0 0;font:14px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
-.py details{margin:12px 0}.py summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--brand-ink);font-weight:600}.py details pre{max-height:420px}
 .py .row{margin-top:0;margin-bottom:12px}
 
 .care ul{margin:0;padding-left:1.2em;max-width:75ch}
